@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Dia 07.08/1.0.0": {
+        "runtime": {
+          "Dia 07.08.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Dia 07.08/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\arthu\OneDrive\Documentos\Dia 07.08\bin\Debug\net10.0\Dia 07.08.exe
+C:\Users\arthu\OneDrive\Documentos\Dia 07.08\bin\Debug\net10.0\Dia 07.08.deps.json
+C:\Users\arthu\OneDrive\Documentos\Dia 07.08\bin\Debug\net10.0\Dia 07.08.runtimeconfig.json
+C:\Users\arthu\OneDrive\Documentos\Dia 07.08\bin\Debug\net10.0\Dia 07.08.dll
+C:\Users\arthu\OneDrive\Documentos\Dia 07.08\bin\Debug\net10.0\Dia 07.08.pdb
+C:\Users\arthu\OneDrive\Documentos\Dia 07.08\obj\Debug\net10.0\Dia 07.08.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthu\OneDrive\Documentos\Dia 07.08\obj\Debug\net10.0\Dia 07.08.AssemblyInfoInputs.cache
+C:\Users\arthu\OneDrive\Documentos\Dia 07.08\obj\Debug\net10.0\Dia 07.08.AssemblyInfo.cs
+C:\Users\arthu\OneDrive\Documentos\Dia 07.08\obj\Debug\net10.0\Dia 07.08.csproj.CoreCompileInputs.cache
+C:\Users\arthu\OneDrive\Documentos\Dia 07.08\obj\Debug\net10.0\Dia 07.08.dll
+C:\Users\arthu\OneDrive\Documentos\Dia 07.08\obj\Debug\net10.0\refint\Dia 07.08.dll
+C:\Users\arthu\OneDrive\Documentos\Dia 07.08\obj\Debug\net10.0\Dia 07.08.pdb
+C:\Users\arthu\OneDrive\Documentos\Dia 07.08\obj\Debug\net10.0\Dia 07.08.genruntimeconfig.cache
+C:\Users\arthu\OneDrive\Documentos\Dia 07.08\obj\Debug\net10.0\ref\Dia 07.08.dll
